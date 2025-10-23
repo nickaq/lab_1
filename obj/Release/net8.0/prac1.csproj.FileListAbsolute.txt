@@ -1,0 +1,14 @@
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/bin/Release/net8.0/prac1
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/bin/Release/net8.0/prac1.deps.json
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/bin/Release/net8.0/prac1.runtimeconfig.json
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/bin/Release/net8.0/prac1.dll
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/bin/Release/net8.0/prac1.pdb
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/obj/Release/net8.0/prac1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/obj/Release/net8.0/prac1.AssemblyInfoInputs.cache
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/obj/Release/net8.0/prac1.AssemblyInfo.cs
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/obj/Release/net8.0/prac1.csproj.CoreCompileInputs.cache
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/obj/Release/net8.0/prac1.dll
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/obj/Release/net8.0/refint/prac1.dll
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/obj/Release/net8.0/prac1.pdb
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/obj/Release/net8.0/prac1.genruntimeconfig.cache
+/Users/moritzmuller/playground/university/4/шарпы/fesenko/prac1/obj/Release/net8.0/ref/prac1.dll
